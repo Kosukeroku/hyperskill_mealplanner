@@ -1,0 +1,35 @@
+type: edu
+files:
+  - name: src/mealplanner/Main.java
+    visible: true
+    learner_created: false
+  - name: build.gradle
+    visible: true
+    learner_created: false
+  - name: test/MealPlannerTests.java
+    visible: false
+    learner_created: false
+  - name: src/mealplanner/UserInterface.java
+    visible: true
+    learner_created: true
+  - name: src/mealplanner/Action.java
+    visible: true
+    learner_created: true
+  - name: src/mealplanner/Category.java
+    visible: true
+    learner_created: true
+  - name: src/mealplanner/Recipe.java
+    visible: true
+    learner_created: true
+  - name: src/mealplanner/RecipeStorage.java
+    visible: true
+    learner_created: true
+  - name: src/mealplanner/DatabaseManager.java
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/learn/step/25573#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Fri, 12 Sep 2025 14:16:42 UTC"
+record: 3
